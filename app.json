@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "모닥불",
+    "slug": "modakbul",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#EBA274"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.shj722.modakbul"
+    },
+    "android": {},
+    "web": {},
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
